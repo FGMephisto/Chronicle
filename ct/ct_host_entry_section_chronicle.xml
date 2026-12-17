@@ -9,7 +9,7 @@
 	<!-- Section - Active -->
 	<!-- Adjusted -->
 	<windowclass name="ct_power">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<sheetdata>
 			<anchor_listitem_left_flat />
 			<anchor_listitem_right_flat />
@@ -451,7 +451,7 @@
 
 	<!-- Adjusted -->
 	<windowclass name="ct_section_active_vehicle_component_action">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<sheetdata>
 			<anchor_listitem_left_flat />
 			<anchor_listitem_right_flat />

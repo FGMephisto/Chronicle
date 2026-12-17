@@ -27,7 +27,7 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="location_bastion_sublocation_entry" copy="location_sublocation_entry">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function onLockModeChanged(bReadOnly)
 				if super and super.onLockModeChanged then

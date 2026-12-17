@@ -179,11 +179,15 @@
 
 
 	<windowclass name="charsheet_skilllist_item">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script file="campaign/scripts/char_skill_chronicle.lua" />
 		<sheetdata>
-			<anchor_listitem_left_sm />
-			<anchor_listitem_right_sm />
+			<anchor_listitem_left>
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right>
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<hsc name="stat_filter">
 				<script>

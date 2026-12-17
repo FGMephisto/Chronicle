@@ -46,11 +46,15 @@
 	</windowclass>
 
 	<windowclass name="charsheet_statlist_item">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script file="campaign/scripts/char_statlist_item_chronicle.lua" />
 		<sheetdata>
-			<anchor_listitem_left_sm />
-			<anchor_listitem_right_sm />
+			<anchor_listitem_left>
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right>
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<hs name="group" />
 			<hsc name="groupid" />
@@ -141,7 +145,7 @@
 	</windowclass>
 
 	<windowclass name="charsheet_stat_editorlist_item">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function updateScore()
 				local node = getDatabaseNode();

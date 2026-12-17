@@ -55,7 +55,7 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="ref_class_spell">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function onInit()
 				self.onLockModeChanged(WindowManager.getWindowReadOnlyState(self));
@@ -66,8 +66,12 @@
 			end
 		</script>
 		<sheetdata>
-			<anchor_listitem_left_sm />
-			<anchor_listitem_right_sm />
+			<anchor_listitem_left>
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right>
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<button_listitem_idelete_left name="idelete" />
 			<number_listitem_left name="level">

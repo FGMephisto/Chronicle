@@ -81,7 +81,7 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="ps_bastion_facility_entry">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function onDrop(x, y, draginfo)
 				return CharBastionManager.onPartyFacilityDrop(getDatabaseNode(), draginfo);

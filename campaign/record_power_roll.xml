@@ -172,10 +172,14 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="power_action_editor_cast_choice_entry">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<sheetdata>
-			<anchor_listitem_left_sm />
-			<anchor_listitem_right_sm />
+			<anchor_listitem_left>
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right>
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<button_listitem_idelete_left name="idelete">
 				<editmode>list_iedit</editmode>
@@ -487,10 +491,14 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="power_action_editor_damage_entry">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<sheetdata>
-			<anchor_listitem_left_sm />
-			<anchor_listitem_right_sm />
+			<anchor_listitem_left>
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right>
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<button_listitem_idelete_left name="idelete">
 				<editmode>list_iedit</editmode>
@@ -615,8 +623,12 @@
 	<windowclass name="power_action_editor_heal_entry">
 		<margins control="0,0,0,5" />
 		<sheetdata>
-			<anchor_listitem_left_sm />
-			<anchor_listitem_right_sm />
+			<anchor_listitem_left>
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right>
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<button_listitem_idelete_left name="idelete">
 				<editmode>list_iedit</editmode>
@@ -673,7 +685,7 @@
 		</subwindow>
 	</template>
 	<windowclass name="power_action_editor_scale_entry">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function onInit()
 				self.onDataChanged();
@@ -684,8 +696,12 @@
 			end
 		</script>
 		<sheetdata>
-			<anchor_listitem_left_sm />
-			<anchor_listitem_right_sm />
+			<anchor_listitem_left>
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right>
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<spacer_listitem_left name="spacer_scaling">
 				<anchored width="20" />

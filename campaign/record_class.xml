@@ -184,7 +184,7 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="reference_classfeature_listitem">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function onInit()
 				self.onLockModeChanged(WindowManager.getWindowReadOnlyState(self));
@@ -195,8 +195,12 @@
 			end
 		</script>
 		<sheetdata>
-			<anchor_listitem_left_sm name="leftanchor" />
-			<anchor_listitem_right_sm name="rightanchor" />
+			<anchor_listitem_left name="leftanchor">
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right name="rightanchor">
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<button_listitem_idelete_left name="idelete" />
 			<linkc_listitem_left name="shortcut">
@@ -213,7 +217,7 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="reference_classfeaturechoice_listitem">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function onInit()
 				self.onLockModeChanged(WindowManager.getWindowReadOnlyState(self));
@@ -224,8 +228,12 @@
 			end
 		</script>
 		<sheetdata>
-			<anchor_listitem_left_sm name="leftanchor" />
-			<anchor_listitem_right_sm name="rightanchor" />
+			<anchor_listitem_left name="leftanchor">
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right name="rightanchor">
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<button_listitem_idelete_left name="idelete" />
 			<linkc_listitem_left name="shortcut">
@@ -480,7 +488,7 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="startingequipment_item_entry">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function onInit()
 				self.onLockModeChanged(WindowManager.getWindowReadOnlyState(self));
@@ -592,7 +600,7 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="reference_class_specialization_listitem_2014">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function onInit()
 				self.onLockModeChanged(WindowManager.getWindowReadOnlyState(self));
@@ -603,8 +611,12 @@
 			end
 		</script>
 		<sheetdata>
-			<anchor_listitem_left_sm name="leftanchor" />
-			<anchor_listitem_right_sm name="rightanchor" />
+			<anchor_listitem_left name="leftanchor">
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right name="rightanchor">
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<button_listitem_idelete_left name="idelete" />
 			<linkc_listitem_left name="shortcut">

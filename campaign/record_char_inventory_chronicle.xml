@@ -143,7 +143,7 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="char_invitem">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script file="campaign/scripts/char_invitem_chronicle.lua" />
 		<sheetdata>
 			<hidden_record_isidentified name="isidentified">
@@ -151,8 +151,12 @@
 				<ignorehost />
 			</hidden_record_isidentified>
 
-			<anchor_listitem_left_sm />
-			<anchor_listitem_right_sm />
+			<anchor_listitem_left>
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right>
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<button_listitem_idelete_left name="idelete" />
 			<linkc_listitem_left name="shortcut">
@@ -334,7 +338,7 @@
 		</sheetdata>
 	</windowclass>
 	<windowclass name="char_currencyitem">
-		<margins control="0,0,0,2" />
+		<margins control="0,0,0,3" />
 		<script>
 			function onInit()
 				self.onLockModeChanged(WindowManager.getWindowReadOnlyState(self));
@@ -345,8 +349,12 @@
 			end
 		</script>
 		<sheetdata>
-			<anchor_listitem_left_sm />
-			<anchor_listitem_right_sm />
+			<anchor_listitem_left>
+				<anchored offset="0,4" />
+			</anchor_listitem_left>
+			<anchor_listitem_right>
+				<anchored offset="0,4" />
+			</anchor_listitem_right>
 
 			<button_listitem_idelete_left name="idelete" />
 			<number_dropadd_listitem_left name="amount">
