@@ -1,17 +1,17 @@
-# Workspace Guidelines
+# Chronicle System Ruleset Guidelines
 
-## Clean Code & Git-Tracked Updates
-- Do **not** append inline `-- Adjusted` or `-- Added` comments to function signatures.
-- Do **not** leave commented-out legacy code blocks. Rely on Git history, branches, version tags, and 3-way diffs to track differences against upstream.
+Shared FGU engine invariants, CoreRPG template conventions, XML/Lua layout rules, Git safety, and pre-`/reload` validation live in the **`fgu-dev`** plugin (`rules/AGENTS.md`). This file covers **Chronicle-specific** rules only.
 
-## Git Commits & Baseline Synchronization Safety
-- When syncing or updating rulesets against CoreRPG / 3.5E baseline updates, **never** perform broad staging (`git add -A` or `git add .`) without explicit confirmation.
-- Only stage and commit files that have been explicitly reconciled, adapted, and tested.
+## Naming, Encoding & Baseline
+- **Baseline**: Layered on `CoreRPG` (`<importruleset source="CoreRPG" />`), derived from 5E (`Backup/5E`, `Backup/CoreRPG`).
+- **File Suffix**: Ruleset-owned XML and Lua files use the `_chronicle` suffix (`*_chronicle.xml`, `*_chronicle.lua`, `strings/strings_chronicle.xml`).
+- **XML Encoding**: Chronicle XML files use `encoding="iso-8859-1"`; stick to ASCII characters in XML and string resources.
+- **Custom Code Comments & Placement**: Do **not** append inline `-- Adjusted` or `-- Added` comments to function signatures. Place custom functions that do not originate from upstream baseline scripts at the bottom of the file under `-- CHRONICLE CUSTOM SYSTEMS`.
 
-## Debugging & Diagnostics
-- Whenever the user asks to debug or reports an error, immediately check the recent entries in `C:\Users\Phili\OneDrive\Dokumente\RPG\Fantasy Grounds Unity Data\channels\Test\console.log`.
-- Look up campaign DB structure and stored nodes in `C:\Users\Phili\OneDrive\Dokumente\RPG\Fantasy Grounds Unity Data\channels\Test\campaigns\<CampaignName>\db.xml` (e.g. `HarnMaster Dev\db.xml`) and chat output in `chatlog.html`.
+## Testing
+- Run `.agent/tests/run_tests.ps1` (executes the shared `fgu_validate.py` static validator followed by LuaJIT unit tests in `.agent/tests/test_*.lua`).
 
-## Custom Ruleset Functions
-- Any custom functions created specifically for a custom ruleset (e.g., Chronicle, HarnMaster, Star Wars) that do not originate from upstream baseline scripts must be placed at the bottom of the file under a dedicated section header (e.g., `-- CHRONICLE CUSTOM SYSTEMS`).
-
+## Rule Reference Knowledge Base
+- Reference PDFs live in `.agent/knowledge/`:
+  - `Sword_Chronicle_Feudal_Fantasy_Roleplaying.pdf`
+  - `SIFRP_Chronicle_of_Sorcery.pdf`
